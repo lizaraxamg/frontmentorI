@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Frontend Mentor - QR code component
 
 ![Design preview for the QR code component coding challenge](./preview.jpg)
@@ -85,3 +86,7 @@ We love receiving feedback! We're always looking to improve our challenges and o
 This challenge is completely free. Please share it with anyone who will find it useful for practice.
 
 **Have fun building!** 🚀
+=======
+# frontmentorI
+É minha primeira atividade aprendida na plataforma trabalhada na plataforma front-mentor
+>>>>>>> 9599f2a6cbdd9e050306d3521a900f0a94a55eb4
