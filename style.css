@@ -1,0 +1,65 @@
+/* 1. Reset Básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. Importação da Fonte Outfit */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap');
+
+/* 3. Estilo do Corpo (Fundo e Centralização) */
+body {
+    /* Cor de fundo do guia de estilo (Slate 300) */
+    background-color: hsl(212, 45%, 89%); 
+    /* Fonte do guia de estilo */
+    font-family: 'Outfit', sans-serif; 
+    
+    /* Centralização na tela */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; 
+}
+
+/* 4. Estilo do Cartão Principal (.card) */
+.card {
+    /* Cor de fundo do guia de estilo (White) */
+    background-color: hsl(0, 0%, 100%); 
+    
+    width: 90%; 
+    max-width: 320px; 
+    padding: 16px;
+    
+    /* Cantos arredondados */
+    border-radius: 20px;
+    /* Sombra suave */
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1); 
+    
+    text-align: center;
+}
+
+/* 5. Estilo da Imagem */
+.card-image {
+    width: 100%; 
+    border-radius: 10px; 
+    margin-bottom: 24px;
+}
+
+/* 6. Estilo do Título e Descrição */
+.card-title {
+    /* Cor do Título (Slate 900) */
+    color: hsl(218, 44%, 22%);
+    font-weight: 700; 
+    font-size: 22px; 
+    margin-bottom: 16px;
+    padding: 0 8px; 
+}
+
+.card-description {
+    /* Cor da Descrição (Slate 500) */
+    color: hsl(216, 15%, 48%);
+    font-weight: 400; 
+    font-size: 15px;
+    padding: 0 16px 24px 16px; 
+}
